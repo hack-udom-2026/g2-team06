@@ -9,22 +9,126 @@ body {
   justify-content: center;
   text-align: center;
   color: white;
-  background: #000;
+  background:
+    radial-gradient(circle at 50% 38%, rgba(255, 226, 130, 0.9) 45px, transparent 46px),
+    linear-gradient(#ff9a6c, #ff6f91 45%, #5b4b9a 60%, #134b73);
+}
+
+h1, p, .form, input, button, ul {
+  position: relative;
+  z-index: 1;
+}
+
+.luffy-bg {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  opacity: 0.35;
+  pointer-events: none;
+}
+
+.luffy-bg > div {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.hat {
+  top: 12%;
+  width: 320px;
+  height: 80px;
+  background: #f2c14e;
+  border-radius: 160px 160px 20px 20px;
+  border-bottom: 10px solid #d9a536;
+}
+
+.ribbon {
+  top: 23%;
+  width: 320px;
+  height: 24px;
+  background: #e53935;
+  border-radius: 4px;
+}
+
+.hair {
+  top: 26%;
+  width: 240px;
+  height: 50px;
+  background: #1a1a1a;
+  border-radius: 20px 20px 0 0;
+}
+
+.face {
+  top: 29%;
+  width: 210px;
+  height: 200px;
+  background: #ffd2a6;
+  border-radius: 0 0 105px 105px;
+}
+
+.eye {
+  top: 42%;
+  width: 18px;
+  height: 28px;
+  background: #1a1a1a;
+  border-radius: 50%;
+}
+
+.eye-left {
+  left: calc(50% - 46px);
+}
+
+.eye-right {
+  left: calc(50% + 28px);
+}
+
+.scar {
+  top: 49%;
+  left: calc(50% - 68px);
+  width: 28px;
+  height: 4px;
+  background: #c94a3a;
+  transform: rotate(-15deg);
+}
+
+.smile {
+  top: 55%;
+  width: 100px;
+  height: 44px;
+  border-bottom: 8px solid #7a2e1e;
+  border-radius: 0 0 50px 50px;
+}
+
+.form {
+  display: flex;
+  gap: 8px;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 16px 20px;
+  border: 3px solid #ffb3c6;
+  border-radius: 28px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
 }
 
 input {
-  padding: 8px 12px;
+  padding: 10px 16px;
   font-size: 16px;
+  font-family: inherit;
+  border: 2px solid #ffb3c6;
+  border-radius: 999px;
+  outline: none;
 }
 
 button {
-  background-color: #2196f3;
+  background-color: #4fc3f7;
   color: white;
   border: none;
-  padding: 8px 16px;
+  padding: 10px 20px;
   font-size: 16px;
-  border-radius: 6px;
+  font-weight: bold;
+  font-family: inherit;
+  border-radius: 999px;
   cursor: pointer;
+  box-shadow: 0 4px 10px rgba(79, 195, 247, 0.4);
 }
 
 ul {
@@ -35,6 +139,6 @@ ul {
   background-color: #f44336;
   padding: 2px 8px;
   font-size: 12px;
-  border-radius: 4px;
+  border-radius: 999px;
   margin-left: 8px;
 }
